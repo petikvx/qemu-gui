@@ -6,6 +6,3 @@
 
 # Binaire compilé
 qemu-gui
-
-# Outils téléchargés
-*.exe
