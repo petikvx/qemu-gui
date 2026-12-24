@@ -1,0 +1,11 @@
+# Disques virtuels et images
+*.qcow2
+*.img
+*.raw
+*.iso
+
+# Binaire compilé
+qemu-gui
+
+# Outils téléchargés
+*.exe
